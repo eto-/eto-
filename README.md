@@ -5,7 +5,7 @@ cryogenic electronics laboratory. I develop photodetectors and their readout,
 from the sensor to the data: low-noise electronics, cryogenics, data
 acquisition, firmware and analysis.
 
-My work goes into [papers](https://inspirehep.net/authors/1029721) rather than
+My work goes into [articles](https://inspirehep.net/authors/1029721) rather than public
 software. Here you find some of the tools I wrote along the way:
 
 - **[flamel](https://github.com/eto-/flamel)**: command-line DAQ for CAEN digitizers (C++)
