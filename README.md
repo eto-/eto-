@@ -17,4 +17,4 @@ software. Here you find some of the tools I wrote along the way:
 
 I also contribute to the [LibrePCB](https://librepcb.org) component libraries.
 
-📫 alessandro@razeto.it · Telegram [@arazeto](https://t.me/arazeto)
+📫 Telegram [@arazeto](https://t.me/arazeto)
